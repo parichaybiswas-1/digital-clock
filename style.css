@@ -1,0 +1,96 @@
+body {
+    margin: 0;
+    font-family: sans-serif;
+    overflow: hidden;
+    color: white;
+}
+
+#background {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    transition: background 1.5s ease;
+}
+
+/* Sun */
+#sun {
+    position: absolute;
+    top: 15%;
+    left: 70%;
+    width: 120px;
+    height: 120px;
+    background: yellow;
+    border-radius: 50%;
+    box-shadow: 0 0 50px yellow;
+    transition: opacity 1s ease;
+}
+
+/* Moon */
+#moon {
+    position: absolute;
+    top: 20%;
+    left: 70%;
+    width: 100px;
+    height: 100px;
+    background: #ddd;
+    border-radius: 50%;
+    box-shadow: 0 0 30px white;
+    transition: opacity 1s ease;
+}
+
+/* Stars */
+#stars {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: transparent;
+    background-image: radial-gradient(white 1px, transparent 1px);
+    background-size: 3px 3px;
+    opacity: 0;
+    transition: opacity 1.5s ease;
+}
+
+/* Container */
+.container {
+    position: relative;
+    z-index: 10;
+    width: 350px;
+    margin: 100px auto;
+    text-align: center;
+    background: rgba(0,0,0,0.5);
+    padding: 30px;
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+}
+
+#clock {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.alarm select {
+    padding: 10px;
+    margin: 5px;
+    border-radius: 6px;
+    border: none;
+}
+
+button {
+    padding: 10px 20px;
+    margin-top: 15px;
+    margin-right: 5px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+#setAlarmBtn {
+    background: lightgreen;
+}
+
+#clearAlarmBtn {
+    background: tomato;
+}
